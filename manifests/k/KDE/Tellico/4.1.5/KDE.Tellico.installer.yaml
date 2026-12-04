@@ -6,18 +6,18 @@ PackageVersion: 4.1.5
 InstallerType: nullsoft
 UpgradeBehavior: install
 ProductCode: Tellico
-ReleaseDate: 2026-11-24
+ReleaseDate: 2026-12-03
 Installers:
 - Architecture: x64
   Scope: user
-  InstallerUrl: https://cdn.kde.org/ci-builds/office/tellico/4.3/windows/tellico-4.3-2382-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: FEBAFCB1B4606A230FF3E818480B7C36186874368B06A2466450EA8EFE3A3C8D
+  InstallerUrl: https://cdn.kde.org/ci-builds/office/tellico/4.3/windows/tellico-4.3-2397-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: DFF4F7C4536A85C0E7A1262159EF82AA790E4493054E44AD3B13EE03DFC82949
   InstallerSwitches:
     Custom: /CurrentUser
 - Architecture: x64
   Scope: machine
-  InstallerUrl: https://cdn.kde.org/ci-builds/office/tellico/4.3/windows/tellico-4.3-2382-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: FEBAFCB1B4606A230FF3E818480B7C36186874368B06A2466450EA8EFE3A3C8D
+  InstallerUrl: https://cdn.kde.org/ci-builds/office/tellico/4.3/windows/tellico-4.3-2397-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: DFF4F7C4536A85C0E7A1262159EF82AA790E4493054E44AD3B13EE03DFC82949
   InstallerSwitches:
     Custom: /AllUsers
 ManifestType: installer
